@@ -1,0 +1,3 @@
+cluster,n_clients,subscription_rate,age,campaign,euribor3m,emp_var_rate,nr_employed,cons_conf_idx,share_cellular,share_prev_contacted
+0,23478,0.049,40.182,2.797,4.819,1.119,5213.451,-39.46,0.504,0.0
+1,11521,0.2423,39.696,2.09,1.174,-2.033,5072.096,-42.637,0.901,0.111

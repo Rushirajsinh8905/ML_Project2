@@ -1,0 +1,887 @@
+{
+  "final_model": "Random Forest",
+  "calibration_method": "none",
+  "best_params": "{\"class_weight\": null, \"max_depth\": 14, \"min_samples_leaf\": 20}",
+  "score_type": "probability",
+  "default_threshold": 0.5,
+  "tuned_threshold": 0.2648908270622895,
+  "operating_thresholds": {
+    "F1-optimal (balanced)": 0.2648908270622895,
+    "High precision (precision >= 60%)": 0.41093831610668147,
+    "High recall (recall >= 80%)": 0.06052488144075486,
+    "Call the top 20% of clients": 0.10909872222024178
+  },
+  "score_quantiles": [
+    0.012426529361124351,
+    0.019565051860125592,
+    0.021448176113656254,
+    0.022658596431914268,
+    0.023882349211465915,
+    0.024913128828952226,
+    0.02596418841370891,
+    0.026930910633401795,
+    0.027877445066045052,
+    0.028781814761262115,
+    0.02966867662301846,
+    0.03053545996075138,
+    0.03140322753805975,
+    0.03224959165236441,
+    0.033074156159399466,
+    0.033887000560317376,
+    0.034701651597555686,
+    0.03542467451398884,
+    0.0361752764448001,
+    0.0369089450652646,
+    0.03765192188529695,
+    0.03843222127205577,
+    0.039092411357536556,
+    0.03979620557262898,
+    0.04057052738430175,
+    0.0412919616067314,
+    0.041984029052579544,
+    0.04267967382509171,
+    0.043353730882577206,
+    0.044020733606358026,
+    0.044697572490069185,
+    0.04530052157812033,
+    0.04598168364832544,
+    0.04663386589800329,
+    0.047335240811118694,
+    0.04802598502899731,
+    0.04868271509246048,
+    0.049298253423418106,
+    0.04988171500088224,
+    0.0505639502258564,
+    0.05121507321607366,
+    0.051897420186190944,
+    0.05260102436906683,
+    0.05323428241991275,
+    0.053922051105015,
+    0.054542153379918044,
+    0.05522182840682846,
+    0.05590104958931556,
+    0.056578295296703614,
+    0.0572354938146386,
+    0.057919910878632075,
+    0.058627480472465174,
+    0.05941831128745461,
+    0.06016656738129916,
+    0.06087923517206052,
+    0.061686142876146835,
+    0.06251631158234433,
+    0.06333772855425426,
+    0.064217060204866,
+    0.06507948901926905,
+    0.06594907135234515,
+    0.06678920115123547,
+    0.06780069195571159,
+    0.06877936891653141,
+    0.06979339392844434,
+    0.07082229298970075,
+    0.07193760265922801,
+    0.07312498062091408,
+    0.07456356384375168,
+    0.0758777094147352,
+    0.07766619175525696,
+    0.07932982989625044,
+    0.08117543493087845,
+    0.0832271198150463,
+    0.0855375128097723,
+    0.08790798656137444,
+    0.09066329943917897,
+    0.09395130120938557,
+    0.09806186332628586,
+    0.10312516834598033,
+    0.10909872222024178,
+    0.11616108249163017,
+    0.12582094262823484,
+    0.14251945900061627,
+    0.16883598563207594,
+    0.2095851996526278,
+    0.25223294753634107,
+    0.28153419152306364,
+    0.301279605144185,
+    0.3172105923123994,
+    0.3315418033394415,
+    0.3475523348160238,
+    0.3623923975892519,
+    0.38053876615643556,
+    0.40447085243156167,
+    0.43925703296724367,
+    0.48779434775599456,
+    0.5401902752308267,
+    0.6491577688786293,
+    0.7258621815400134,
+    0.8547141293113892
+  ],
+  "value_ratio_assumption": 5.0,
+  "test_metrics_default_threshold": {
+    "accuracy": 0.8999514327343371,
+    "precision": 0.6756756756756757,
+    "recall": 0.21551724137931033,
+    "f1": 0.32679738562091504,
+    "roc_auc": 0.8155442154401726,
+    "pr_auc": 0.4924111896173172,
+    "brier": 0.07491687471919267
+  },
+  "test_metrics_tuned_threshold": {
+    "accuracy": 0.8826291079812206,
+    "precision": 0.4825090470446321,
+    "recall": 0.5747126436781609,
+    "f1": 0.5245901639344263,
+    "roc_auc": 0.8155442154401726,
+    "pr_auc": 0.4924111896173172,
+    "brier": 0.07491687471919267
+  },
+  "test_metrics_ci": {
+    "pr_auc": [
+      0.45332358078002283,
+      0.5307391409730835
+    ],
+    "roc_auc": [
+      0.7958678375211137,
+      0.8336571071024806
+    ],
+    "precision": [
+      0.4483955086513683,
+      0.51398912437256
+    ],
+    "recall": [
+      0.5391316451541196,
+      0.6086377498285865
+    ],
+    "f1": [
+      0.4942953216374269,
+      0.553493677277412
+    ],
+    "brier": [
+      0.07034627925088142,
+      0.07952804560232486
+    ]
+  },
+  "model_selection": {
+    "verdicts_vs_best": {
+      "Random Forest": "(best)",
+      "Gradient Boosting": "tied (p >= 0.05)",
+      "Neural Network (MLP)": "worse (p < 0.05)",
+      "Logistic Regression (L2)": "worse (p < 0.05)",
+      "Logistic Regression (L1)": "worse (p < 0.05)",
+      "LDA": "worse (p < 0.05)",
+      "Logistic Regression (L2) + PCA": "worse (p < 0.05)",
+      "Decision Tree": "worse (p < 0.05)",
+      "SVC": "not comparable (subsample)",
+      "Naive Bayes (Gaussian)": "worse (p < 0.05)",
+      "Dummy (majority class)": "worse (p < 0.05)"
+    },
+    "note": "Nadeau-Bengio corrected paired t-test on 5 CV folds; low power, so 'tied' means 'cannot be distinguished', not 'identical'."
+  },
+  "calibration": {
+    "chosen_method": "none",
+    "rule": "adopt calibration only if out-of-fold Brier improves by >= 1%",
+    "out_of_fold": {
+      "none": {
+        "brier": 0.07705760821487774,
+        "brier_skill_score": 0.22917729020147914,
+        "ece": 0.005842229458500466,
+        "log_loss": 0.27260691446398444,
+        "pr_auc": 0.4658453102773662,
+        "roc_auc": 0.7982938431771759
+      },
+      "sigmoid": {
+        "brier": 0.07794548590293023,
+        "brier_skill_score": 0.2202956716133989,
+        "ece": 0.013555014032498803,
+        "log_loss": 0.2757039532046413,
+        "pr_auc": 0.4626891521016111,
+        "roc_auc": 0.7975096780983733
+      },
+      "isotonic": {
+        "brier": 0.07733196488942272,
+        "brier_skill_score": 0.22643284536049268,
+        "ece": 0.0019337990605013645,
+        "log_loss": 0.2733067736434391,
+        "pr_auc": 0.4616936247033099,
+        "roc_auc": 0.7971346142212253
+      }
+    },
+    "test_deployed": {
+      "brier": 0.07491687471919267,
+      "brier_skill_score": 0.2506826082153766,
+      "ece": 0.012436335436296748,
+      "log_loss": 0.26475440690240176,
+      "mean_predicted": 0.11162887517899947,
+      "observed_rate": 0.11267605633802817
+    }
+  },
+  "gains": [
+    {
+      "top_share": 0.1,
+      "capture": 0.46839080459770116,
+      "precision": 0.5275080906148867,
+      "lift": 4.681634304207119
+    },
+    {
+      "top_share": 0.2,
+      "capture": 0.6551724137931034,
+      "precision": 0.36893203883495146,
+      "lift": 3.274271844660194
+    },
+    {
+      "top_share": 0.3,
+      "capture": 0.7514367816091954,
+      "precision": 0.2820927723840345,
+      "lift": 2.503573354908306
+    },
+    {
+      "top_share": 0.4,
+      "capture": 0.7974137931034483,
+      "precision": 0.2246054229057062,
+      "lift": 1.9933731282881426
+    },
+    {
+      "top_share": 0.5,
+      "capture": 0.8491379310344828,
+      "precision": 0.1913240530916154,
+      "lift": 1.6980009711880866
+    },
+    {
+      "top_share": 0.6,
+      "capture": 0.8807471264367817,
+      "precision": 0.16536282708389533,
+      "lift": 1.467595090369571
+    },
+    {
+      "top_share": 0.7,
+      "capture": 0.9094827586206896,
+      "precision": 0.14639222941720628,
+      "lift": 1.2992310360777057
+    },
+    {
+      "top_share": 0.8,
+      "capture": 0.9439655172413793,
+      "precision": 0.13294212869283692,
+      "lift": 1.1798613921489276
+    },
+    {
+      "top_share": 0.9,
+      "capture": 0.9755747126436781,
+      "precision": 0.12212230215827338,
+      "lift": 1.0838354316546763
+    },
+    {
+      "top_share": 1.0,
+      "capture": 1.0,
+      "precision": 0.11267605633802817,
+      "lift": 1.0
+    }
+  ],
+  "fairness_age_group": [
+    {
+      "age_group": "<30",
+      "n": 816,
+      "actual_rate": 0.15318627450980393,
+      "flagged_rate": 0.23651960784313725,
+      "precision": 0.44559585492227977,
+      "recall": 0.688
+    },
+    {
+      "age_group": "30-39",
+      "n": 2571,
+      "actual_rate": 0.11318553092182031,
+      "flagged_rate": 0.11240762349280435,
+      "precision": 0.5259515570934256,
+      "recall": 0.5223367697594502
+    },
+    {
+      "age_group": "40-49",
+      "n": 1559,
+      "actual_rate": 0.06991661321359846,
+      "flagged_rate": 0.06670942912123155,
+      "precision": 0.4519230769230769,
+      "recall": 0.43119266055045874
+    },
+    {
+      "age_group": "50-59",
+      "n": 1075,
+      "actual_rate": 0.09488372093023256,
+      "flagged_rate": 0.10883720930232559,
+      "precision": 0.4358974358974359,
+      "recall": 0.5
+    },
+    {
+      "age_group": "60+",
+      "n": 156,
+      "actual_rate": 0.4423076923076923,
+      "flagged_rate": 0.8076923076923077,
+      "precision": 0.5079365079365079,
+      "recall": 0.927536231884058
+    }
+  ],
+  "chronological": {
+    "detail": {
+      "train_rows": 35000,
+      "test_rows": 6176,
+      "train_positive_rate": 0.06468571428571429,
+      "test_positive_rate": 0.38455310880829013,
+      "tuned_threshold_on_early_rows": 0.17659420755157285,
+      "metrics_default_threshold": {
+        "accuracy": 0.6154468911917098,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "roc_auc": 0.6810901840235948,
+        "pr_auc": 0.5511931144567064,
+        "brier": 0.2537558935629947
+      },
+      "metrics_tuned_threshold": {
+        "accuracy": 0.6058937823834197,
+        "precision": 0.4912071535022355,
+        "recall": 0.6938947368421052,
+        "f1": 0.5752181500872601,
+        "roc_auc": 0.6810901840235948,
+        "pr_auc": 0.5511931144567064,
+        "brier": 0.2537558935629947
+      },
+      "lift_pr_auc_over_base_rate": 1.4333341788987868,
+      "ci_tuned_threshold": {
+        "pr_auc": [
+          0.5310671361446877,
+          0.5735935470469085
+        ],
+        "roc_auc": [
+          0.6676636102603355,
+          0.6951325776318178
+        ],
+        "precision": [
+          0.4727099263188543,
+          0.5086356568972881
+        ],
+        "recall": [
+          0.6764817419863733,
+          0.713161428652034
+        ],
+        "f1": [
+          0.5592335489891468,
+          0.590739498142585
+        ],
+        "brier": [
+          0.24657811097508006,
+          0.2611272693815726
+        ]
+      },
+      "calibration_on_later_rows": {
+        "brier": 0.2537558935629947,
+        "brier_skill_score": -0.07218376970402374,
+        "ece": 0.1897216436663016,
+        "log_loss": 0.7195822908087631,
+        "mean_predicted": 0.19483146514198854,
+        "observed_rate": 0.38455310880829013
+      }
+    },
+    "final_model_folds": [
+      {
+        "fold": 1,
+        "train_rows": 5835,
+        "test_base_rate": 0.04011657809017658,
+        "pr_auc": 0.04089866389531741,
+        "lift": 1.019495326929002,
+        "roc_auc": 0.5068571463463408
+      },
+      {
+        "fold": 2,
+        "train_rows": 11668,
+        "test_base_rate": 0.0630893193896794,
+        "pr_auc": 0.06626826225183746,
+        "lift": 1.0503879720515434,
+        "roc_auc": 0.512587513425355
+      },
+      {
+        "fold": 3,
+        "train_rows": 17501,
+        "test_base_rate": 0.05451740099434253,
+        "pr_auc": 0.05778810093281464,
+        "lift": 1.0599936878651188,
+        "roc_auc": 0.5185605866219629
+      },
+      {
+        "fold": 4,
+        "train_rows": 23334,
+        "test_base_rate": 0.09257671866963826,
+        "pr_auc": 0.10407263689537521,
+        "lift": 1.1241772055754142,
+        "roc_auc": 0.5141423683271407
+      },
+      {
+        "fold": 5,
+        "train_rows": 29167,
+        "test_base_rate": 0.10817761014915138,
+        "pr_auc": 0.12999264751364145,
+        "lift": 1.2016594499953575,
+        "roc_auc": 0.508945876601161
+      }
+    ]
+  },
+  "economic_presets": [
+    {
+      "label": "Regime 1: euribor3m ~4.86, emp.var +1.1 (n=7,762)",
+      "emp_var_rate": 1.1,
+      "cons_price_idx": 93.994,
+      "cons_conf_idx": -36.4,
+      "euribor3m": 4.857,
+      "nr_employed": 5191.0,
+      "n": 7762
+    },
+    {
+      "label": "Regime 2: euribor3m ~4.96, emp.var +1.4 (n=4,374)",
+      "emp_var_rate": 1.4,
+      "cons_price_idx": 94.465,
+      "cons_conf_idx": -41.8,
+      "euribor3m": 4.959,
+      "nr_employed": 5228.1,
+      "n": 4374
+    },
+    {
+      "label": "Regime 3: euribor3m ~4.96, emp.var +1.4 (n=6,681)",
+      "emp_var_rate": 1.4,
+      "cons_price_idx": 93.918,
+      "cons_conf_idx": -42.7,
+      "euribor3m": 4.962,
+      "nr_employed": 5228.1,
+      "n": 6681
+    },
+    {
+      "label": "Regime 4: euribor3m ~4.96, emp.var +1.4 (n=5,173)",
+      "emp_var_rate": 1.4,
+      "cons_price_idx": 93.444,
+      "cons_conf_idx": -36.1,
+      "euribor3m": 4.964,
+      "nr_employed": 5228.1,
+      "n": 5173
+    },
+    {
+      "label": "Regime 5: euribor3m ~4.12, emp.var -0.1 (n=3,615)",
+      "emp_var_rate": -0.1,
+      "cons_price_idx": 93.2,
+      "cons_conf_idx": -42.0,
+      "euribor3m": 4.12,
+      "nr_employed": 5195.8,
+      "n": 3615
+    },
+    {
+      "label": "Regime 6: euribor3m ~1.64, emp.var -1.8 (n=282)",
+      "emp_var_rate": -1.8,
+      "cons_price_idx": 92.843,
+      "cons_conf_idx": -50.0,
+      "euribor3m": 1.64,
+      "nr_employed": 5099.1,
+      "n": 282
+    },
+    {
+      "label": "Regime 7: euribor3m ~1.41, emp.var -1.8 (n=2,457)",
+      "emp_var_rate": -1.8,
+      "cons_price_idx": 93.075,
+      "cons_conf_idx": -47.1,
+      "euribor3m": 1.405,
+      "nr_employed": 5099.1,
+      "n": 2457
+    },
+    {
+      "label": "Regime 8: euribor3m ~1.29, emp.var -1.8 (n=5,793)",
+      "emp_var_rate": -1.8,
+      "cons_price_idx": 92.893,
+      "cons_conf_idx": -46.2,
+      "euribor3m": 1.291,
+      "nr_employed": 5099.1,
+      "n": 5793
+    },
+    {
+      "label": "Regime 9: euribor3m ~1.26, emp.var -2.9 (n=715)",
+      "emp_var_rate": -2.9,
+      "cons_price_idx": 92.963,
+      "cons_conf_idx": -40.8,
+      "euribor3m": 1.262,
+      "nr_employed": 5076.2,
+      "n": 715
+    },
+    {
+      "label": "Regime 10: euribor3m ~1.04, emp.var -2.9 (n=177)",
+      "emp_var_rate": -2.9,
+      "cons_price_idx": 92.469,
+      "cons_conf_idx": -33.6,
+      "euribor3m": 1.044,
+      "nr_employed": 5076.2,
+      "n": 177
+    },
+    {
+      "label": "Regime 11: euribor3m ~0.87, emp.var -2.9 (n=770)",
+      "emp_var_rate": -2.9,
+      "cons_price_idx": 92.201,
+      "cons_conf_idx": -31.4,
+      "euribor3m": 0.873,
+      "nr_employed": 5076.2,
+      "n": 770
+    },
+    {
+      "label": "Regime 12: euribor3m ~0.78, emp.var -3.4 (n=267)",
+      "emp_var_rate": -3.4,
+      "cons_price_idx": 92.379,
+      "cons_conf_idx": -29.8,
+      "euribor3m": 0.781,
+      "nr_employed": 5017.5,
+      "n": 267
+    },
+    {
+      "label": "Regime 13: euribor3m ~0.74, emp.var -3.4 (n=446)",
+      "emp_var_rate": -3.4,
+      "cons_price_idx": 92.431,
+      "cons_conf_idx": -26.9,
+      "euribor3m": 0.739,
+      "nr_employed": 5017.5,
+      "n": 446
+    },
+    {
+      "label": "Regime 14: euribor3m ~0.71, emp.var -3.4 (n=357)",
+      "emp_var_rate": -3.4,
+      "cons_price_idx": 92.649,
+      "cons_conf_idx": -30.1,
+      "euribor3m": 0.715,
+      "nr_employed": 5017.5,
+      "n": 357
+    },
+    {
+      "label": "Regime 15: euribor3m ~0.71, emp.var -3.0 (n=172)",
+      "emp_var_rate": -3.0,
+      "cons_price_idx": 92.713,
+      "cons_conf_idx": -33.0,
+      "euribor3m": 0.714,
+      "nr_employed": 5023.5,
+      "n": 172
+    },
+    {
+      "label": "Regime 16: euribor3m ~0.65, emp.var -1.8 (n=264)",
+      "emp_var_rate": -1.8,
+      "cons_price_idx": 93.369,
+      "cons_conf_idx": -34.8,
+      "euribor3m": 0.6475,
+      "nr_employed": 5008.7,
+      "n": 264
+    },
+    {
+      "label": "Regime 17: euribor3m ~0.64, emp.var -1.8 (n=174)",
+      "emp_var_rate": -1.8,
+      "cons_price_idx": 93.749,
+      "cons_conf_idx": -34.6,
+      "euribor3m": 0.644,
+      "nr_employed": 5008.7,
+      "n": 174
+    },
+    {
+      "label": "Regime 18: euribor3m ~0.68, emp.var -1.8 (n=212)",
+      "emp_var_rate": -1.8,
+      "cons_price_idx": 93.876,
+      "cons_conf_idx": -40.0,
+      "euribor3m": 0.684,
+      "nr_employed": 5008.7,
+      "n": 212
+    },
+    {
+      "label": "Regime 19: euribor3m ~0.73, emp.var -1.7 (n=229)",
+      "emp_var_rate": -1.7,
+      "cons_price_idx": 94.055,
+      "cons_conf_idx": -39.8,
+      "euribor3m": 0.732,
+      "nr_employed": 4991.6,
+      "n": 229
+    },
+    {
+      "label": "Regime 20: euribor3m ~0.85, emp.var -1.7 (n=311)",
+      "emp_var_rate": -1.7,
+      "cons_price_idx": 94.215,
+      "cons_conf_idx": -40.3,
+      "euribor3m": 0.846,
+      "nr_employed": 4991.6,
+      "n": 311
+    },
+    {
+      "label": "Regime 21: euribor3m ~0.90, emp.var -1.7 (n=233)",
+      "emp_var_rate": -1.7,
+      "cons_price_idx": 94.027,
+      "cons_conf_idx": -38.3,
+      "euribor3m": 0.899,
+      "nr_employed": 4991.6,
+      "n": 233
+    },
+    {
+      "label": "Regime 22: euribor3m ~0.88, emp.var -1.1 (n=303)",
+      "emp_var_rate": -1.1,
+      "cons_price_idx": 94.199,
+      "cons_conf_idx": -37.5,
+      "euribor3m": 0.879,
+      "nr_employed": 4963.6,
+      "n": 303
+    },
+    {
+      "label": "Regime 23: euribor3m ~0.99, emp.var -1.1 (n=204)",
+      "emp_var_rate": -1.1,
+      "cons_price_idx": 94.601,
+      "cons_conf_idx": -49.5,
+      "euribor3m": 0.987,
+      "nr_employed": 4963.6,
+      "n": 204
+    },
+    {
+      "label": "Regime 24: euribor3m ~1.04, emp.var -1.1 (n=128)",
+      "emp_var_rate": -1.1,
+      "cons_price_idx": 94.767,
+      "cons_conf_idx": -50.8,
+      "euribor3m": 1.045,
+      "nr_employed": 4963.6,
+      "n": 128
+    }
+  ],
+  "dataset": {
+    "file": "bank-additional-full.csv",
+    "rows_used": 41176,
+    "rows_raw": 41188,
+    "duplicates_removed": 12,
+    "n_input_features": 19,
+    "positive_rate": 0.11266271614532737,
+    "dropped_leaky_columns": [
+      "duration"
+    ],
+    "fast_mode": false
+  },
+  "split": {
+    "dev_rows": 34999,
+    "test_rows": 6177,
+    "cv": "5-fold stratified"
+  },
+  "categories": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single",
+      "unknown"
+    ],
+    "education": [
+      "basic.4y",
+      "basic.6y",
+      "basic.9y",
+      "high.school",
+      "illiterate",
+      "professional.course",
+      "university.degree",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "day_of_week": [
+      "fri",
+      "mon",
+      "thu",
+      "tue",
+      "wed"
+    ],
+    "poutcome": [
+      "failure",
+      "nonexistent",
+      "success"
+    ]
+  },
+  "numeric_ranges": {
+    "age": {
+      "min": 17.0,
+      "max": 98.0,
+      "median": 38.0
+    },
+    "campaign": {
+      "min": 1.0,
+      "max": 56.0,
+      "median": 2.0
+    },
+    "pdays": {
+      "min": 0.0,
+      "max": 999.0,
+      "median": 999.0
+    },
+    "previous": {
+      "min": 0.0,
+      "max": 7.0,
+      "median": 0.0
+    },
+    "emp_var_rate": {
+      "min": -3.4,
+      "max": 1.4,
+      "median": 1.1
+    },
+    "cons_price_idx": {
+      "min": 92.201,
+      "max": 94.767,
+      "median": 93.749
+    },
+    "cons_conf_idx": {
+      "min": -50.8,
+      "max": -26.9,
+      "median": -41.8
+    },
+    "euribor3m": {
+      "min": 0.634,
+      "max": 5.045,
+      "median": 4.857
+    },
+    "nr_employed": {
+      "min": 4963.6,
+      "max": 5228.1,
+      "median": 5191.0
+    }
+  },
+  "unsupervised": {
+    "pca_components_for_95pct_variance": 29,
+    "n_encoded_features": 69,
+    "kmeans_best_k_by_silhouette": 2,
+    "kmeans_best_silhouette": 0.2609,
+    "kmeans_silhouette_scores": {
+      "2": 0.2609,
+      "3": 0.2558,
+      "4": 0.2088,
+      "5": 0.1332,
+      "6": 0.1417,
+      "7": 0.1295,
+      "8": 0.1237,
+      "9": 0.1191,
+      "10": 0.1291
+    },
+    "kmeans_cluster_subscription_rate": {
+      "0": 0.049,
+      "1": 0.2423
+    },
+    "kmeans_cluster_sizes": {
+      "0": 23478,
+      "1": 11521
+    },
+    "kmeans_seed_stability_ari_mean": 1.0,
+    "kmeans_seed_stability_ari_min": 1.0,
+    "kmeans_cluster_profile": [
+      {
+        "cluster": 0,
+        "n_clients": 23478,
+        "subscription_rate": 0.049,
+        "age": 40.182,
+        "campaign": 2.797,
+        "euribor3m": 4.819,
+        "emp_var_rate": 1.119,
+        "nr_employed": 5213.451,
+        "cons_conf_idx": -39.46,
+        "share_cellular": 0.504,
+        "share_prev_contacted": 0.0
+      },
+      {
+        "cluster": 1,
+        "n_clients": 11521,
+        "subscription_rate": 0.2423,
+        "age": 39.696,
+        "campaign": 2.09,
+        "euribor3m": 1.174,
+        "emp_var_rate": -2.033,
+        "nr_employed": 5072.096,
+        "cons_conf_idx": -42.637,
+        "share_cellular": 0.901,
+        "share_prev_contacted": 0.111
+      }
+    ],
+    "gmm_best_components_by_bic": 20,
+    "gmm_best_components_by_aic": 20,
+    "gmm_tested_range": [
+      1,
+      20
+    ],
+    "gmm_optimum_at_edge_of_range": true
+  },
+  "importance": {
+    "model_importance_top": {
+      "num__euribor3m": 0.17213376857898266,
+      "num__nr_employed": 0.1586585358771736,
+      "num__pdays_clean": 0.08329257614176042,
+      "cat__poutcome_success": 0.07323093706726873,
+      "num__cons_conf_idx": 0.06825339978594207,
+      "num__prev_contacted": 0.06578566032910085,
+      "num__emp_var_rate": 0.05936678116444781,
+      "num__cons_price_idx": 0.05526005920774506,
+      "num__age": 0.03357925827862409,
+      "num__previous": 0.01733838372309787
+    },
+    "model_importance_grouped_top": {
+      "euribor3m": 0.17213376857898263,
+      "nr_employed": 0.15865853587717357,
+      "pdays": 0.14907823647086124,
+      "poutcome": 0.09635974585920294,
+      "cons_conf_idx": 0.06825339978594205,
+      "emp_var_rate": 0.059366781164447796,
+      "month": 0.05581837624441838,
+      "cons_price_idx": 0.055260059207745044,
+      "age": 0.0523903766019444,
+      "contact": 0.023240745570573415
+    },
+    "permutation_importance_cv_top": {
+      "nr_employed": 0.029556775940633717,
+      "pdays": 0.0238752946817162,
+      "contact": 0.023692265403922275,
+      "euribor3m": 0.019249468249041682,
+      "emp_var_rate": 0.018501002390379502,
+      "poutcome": 0.011802028985310702,
+      "cons_price_idx": 0.008846476477573115,
+      "month": 0.0060865429157229076,
+      "day_of_week": 0.004785677145067351,
+      "cons_conf_idx": 0.004202112433810515
+    },
+    "source": "permutation importance computed on cross-validation validation folds; test set not used"
+  },
+  "versions": {
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "1.26.4"
+  }
+}
